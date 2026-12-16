@@ -12,3 +12,7 @@
 # Estado de waypaper (último fondo aplicado)
 **/.config/waypaper/
 **/.local/state/waypaper/
+
+# Caché de fuentes y compilados de zsh
+**/.local/share/fonts/.uuid
+*.zwc

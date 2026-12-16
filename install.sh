@@ -158,9 +158,9 @@ Módulos:
   zsh       .zshrc, .p10k.zsh, .p10k-monocromo.zsh, .oh-my-zsh/custom
             (+ Oh My Zsh si falta y la pregunta de chsh)
   fonts     .local/share/fonts (+ fc-cache)
-  base      .bashrc, .bash_logout, .fonts.conf, .config/konsolerc,
-            .config/opencode, .config/nvim y nvim-lazy
-            (-> ~/.local/share/nvim/lazy)
+  base      bash/ (.bashrc, .bash_logout), fonts/.fonts.conf,
+            base/.config (konsolerc, opencode), nvim/.config/nvim
+            y nvim-lazy (-> ~/.local/share/nvim/lazy)
   system    Tema GTK en /usr/share/themes y lightdm-gtk-greeter.conf
             en /etc/lightdm (con sudo; solo si se pide explícitamente,
             nunca en la instalación completa)
@@ -376,12 +376,12 @@ if want zsh; then
 fi
 want fonts && add_tree ".local/share/fonts" ".local/share/fonts"
 if want base; then
-    add_file ".bashrc" ".bashrc"
-    add_file ".bash_logout" ".bash_logout"
-    add_file ".fonts.conf" ".fonts.conf"
-    add_file ".config/konsolerc" ".config/konsolerc"
-    add_tree ".config/opencode" ".config/opencode"
-    add_tree ".config/nvim" ".config/nvim"
+    add_file "bash/.bashrc" ".bashrc"
+    add_file "bash/.bash_logout" ".bash_logout"
+    add_file "fonts/.fonts.conf" ".fonts.conf"
+    add_file "base/.config/konsolerc" ".config/konsolerc"
+    add_tree "base/.config/opencode" ".config/opencode"
+    add_tree "nvim/.config/nvim" ".config/nvim"
     add_tree "nvim-lazy" ".local/share/nvim/lazy"
 fi
 sort -u "$LINK_LIST" -o "$LINK_LIST"
@@ -471,6 +471,7 @@ while IFS="$(printf '\t')" read -r src rel; do
     if [[ -L "$dest" || -e "$dest" ]]; then
         if [[ "$(readlink -f "$dest" 2>/dev/null || true)" == "$(readlink -f "$src" 2>/dev/null || true)" ]]; then
             ALREADY=$((ALREADY + 1))
+            case "$rel" in *.sh) chmod +x "$dest" 2>/dev/null || true ;; esac
             continue
         fi
         respaldar "$dest"
@@ -480,6 +481,7 @@ while IFS="$(printf '\t')" read -r src rel; do
     else
         mkdir -p "$(dirname "$dest")"
         ln -s "$src" "$dest"
+        case "$rel" in *.sh) chmod +x "$dest" 2>/dev/null || true ;; esac
     fi
     LINKED=$((LINKED + 1))
     case "$rel" in
