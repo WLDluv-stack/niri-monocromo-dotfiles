@@ -1,2 +1,14 @@
 *.bak
 .DS_Store
+
+# Estado de cmus (biblioteca, caché e historiales; no es config)
+**/.config/cmus/autosave
+**/.config/cmus/cache
+**/.config/cmus/command-history
+**/.config/cmus/search-history
+**/.config/cmus/lib.pl
+**/.config/cmus/playlists/
+
+# Estado de waypaper (último fondo aplicado)
+**/.config/waypaper/
+**/.local/state/waypaper/

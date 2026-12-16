@@ -1,5 +1,7 @@
 spawn-at-startup "wlsunset" "-s" "22:00" "-S" "06:00" "-d" "60" "-t" "4200" "-T" "6500"
 spawn-at-startup "waybar"
+spawn-at-startup "xwayland-satellite"
+spawn-at-startup "/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1"
 spawn-at-startup "swaync"
 spawn-at-startup "waypaper" "--restore"
 spawn-at-startup "wl-paste" "--type" "text" "--watch" "cliphist" "store"
@@ -11,8 +13,8 @@ prefer-no-csd
 screenshot-path "~/Imágenes/Capturas/Captura_%Y-%m-%d_%H-%M-%S.png"
 
 cursor {
-    xcursor-theme "niko"
-    xcursor-size 16
+    xcursor-theme "capitaine-cursors"
+    xcursor-size 24
 }
 
 input {

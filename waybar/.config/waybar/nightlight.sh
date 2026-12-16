@@ -11,10 +11,20 @@ case "$1" in
         fi
         pkill -RTMIN+8 waybar
         ;;
-    cycle)
+    force|cycle)
         if pgrep -x wlsunset > /dev/null; then
             pkill -USR1 -x wlsunset
+        else
+            $START_CMD >/dev/null 2>&1 &
+            for _ in 1 2 3 4 5 6 7 8 9 10; do
+                pgrep -x wlsunset > /dev/null && break
+                sleep 0.1
+            done
+            pkill -USR1 -x wlsunset
+            sleep 0.1
+            pkill -USR1 -x wlsunset
         fi
+        pkill -RTMIN+8 waybar
         ;;
     *)
         if pgrep -x wlsunset > /dev/null; then
