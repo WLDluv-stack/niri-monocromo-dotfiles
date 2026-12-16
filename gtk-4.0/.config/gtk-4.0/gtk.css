@@ -1,0 +1,44 @@
+@define-color window_bg_color #2C2C29;
+@define-color window_fg_color #F8FAE5;
+@define-color view_bg_color #2C2C29;
+@define-color view_fg_color #F8FAE5;
+@define-color headerbar_bg_color #2C2C29;
+@define-color headerbar_fg_color #F8FAE5;
+@define-color headerbar_border_color #787A72;
+@define-color popover_bg_color #2C2C29;
+@define-color popover_fg_color #F8FAE5;
+@define-color dialog_bg_color #2C2C29;
+@define-color dialog_fg_color #F8FAE5;
+@define-color card_bg_color #2C2C29;
+@define-color card_fg_color #F8FAE5;
+@define-color sidebar_bg_color #2C2C29;
+@define-color sidebar_fg_color #B8BAB0;
+@define-color accent_bg_color #F8FAE5;
+@define-color accent_fg_color #2C2C29;
+@define-color accent_color #F8FAE5;
+@define-color error_bg_color #8C8A70;
+@define-color error_fg_color #F8FAE5;
+@define-color error_color #8C8A70;
+
+* {
+    border-radius: 0px;
+    box-shadow: none;
+}
+
+window,
+dialog,
+popover > contents {
+    border: 1px solid #787A72;
+}
+
+button,
+entry {
+    border-radius: 0px;
+    border: 1px solid #787A72;
+}
+
+button.suggested-action {
+    background-color: #F8FAE5;
+    color: #2C2C29;
+    border-color: #F8FAE5;
+}

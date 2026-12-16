@@ -1,0 +1,207 @@
+* {
+    font-family: "JetBrainsMono Nerd Font", monospace;
+    font-size: 12px;
+    font-weight: bold;
+    border: none;
+    border-radius: 0px;
+    min-height: 0;
+}
+
+window#waybar {
+    background: transparent;
+    color: #F8FAE5;
+}
+
+#custom-launcher,
+#workspaces,
+#window,
+#custom-cava,
+#clock,
+#custom-weather,
+#tray,
+#custom-clipboard,
+#custom-screenshot,
+#custom-notification,
+#backlight,
+#custom-nightlight,
+#pulseaudio,
+#bluetooth,
+#network,
+#battery,
+#custom-power {
+    background-color: #2C2C29;
+    color: #F8FAE5;
+    border: 1px solid #787A72;
+    border-radius: 0px;
+    padding: 3px 8px;
+}
+
+#custom-launcher,
+#custom-clipboard,
+#custom-screenshot,
+#custom-notification,
+#custom-nightlight,
+#custom-power {
+    font-size: 14px;
+    padding: 3px 9px;
+}
+
+#custom-launcher {
+    color: #F8FAE5;
+}
+
+#workspaces {
+    padding: 2px 4px;
+}
+
+#workspaces button {
+    color: #787A72;
+    background-color: #2C2C29;
+    padding: 2px 6px;
+    border-radius: 0px;
+    margin: 0 1px;
+}
+
+#workspaces button.active {
+    background-color: #F8FAE5;
+    color: #2C2C29;
+}
+
+#workspaces button:hover {
+    background-color: #B8BAB0;
+    color: #2C2C29;
+}
+
+#workspaces button.urgent {
+    background-color: #8C8A70;
+    color: #F8FAE5;
+}
+
+#window {
+    color: #F8FAE5;
+}
+
+window#waybar.empty #window {
+    background: transparent;
+    border: none;
+    padding: 0;
+}
+
+#custom-cava {
+    color: #B8BAB0;
+    letter-spacing: 1px;
+}
+
+#clock {
+    color: #F8FAE5;
+}
+
+#custom-weather {
+    color: #B8BAB0;
+}
+
+#custom-clipboard {
+    color: #B8BAB0;
+}
+
+#custom-screenshot {
+    color: #B8BAB0;
+}
+
+#custom-notification {
+    color: #F8FAE5;
+}
+
+#backlight {
+    color: #F8FAE5;
+}
+
+#custom-nightlight {
+    color: #F8FAE5;
+}
+
+#custom-nightlight.inactive {
+    color: #787A72;
+}
+
+#pulseaudio {
+    color: #F8FAE5;
+}
+
+#pulseaudio.muted {
+    color: #787A72;
+}
+
+#bluetooth {
+    color: #F8FAE5;
+}
+
+#bluetooth.disabled,
+#bluetooth.off {
+    color: #787A72;
+}
+
+#bluetooth.connected {
+    color: #B8BAB0;
+}
+
+#battery {
+    color: #F8FAE5;
+}
+
+#battery.charging,
+#battery.plugged {
+    color: #B8BAB0;
+}
+
+#battery.warning,
+#battery.critical {
+    background-color: #8C8A70;
+    color: #F8FAE5;
+}
+
+#custom-power {
+    color: #8C8A70;
+}
+
+#custom-power:hover {
+    background-color: #8C8A70;
+    color: #F8FAE5;
+}
+
+#tray menu {
+    background-color: #2C2C29;
+    color: #F8FAE5;
+    border: 1px solid #787A72;
+    border-radius: 0px;
+    padding: 4px;
+}
+
+#tray menu menuitem {
+    background-color: #2C2C29;
+    color: #F8FAE5;
+    padding: 5px 10px;
+}
+
+#tray menu menuitem:hover {
+    background-color: #B8BAB0;
+    color: #2C2C29;
+}
+
+#tray menu menuitem:disabled label {
+    color: #787A72;
+}
+
+#tray menu separator {
+    background-color: #787A72;
+    min-height: 1px;
+    margin: 4px 0px;
+}
+
+#network {
+    color: #F8FAE5;
+}
+
+#network.disconnected {
+    color: #787A72;
+}

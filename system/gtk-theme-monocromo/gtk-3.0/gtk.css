@@ -1,0 +1,84 @@
+* {
+    font-family: "JetBrainsMono Nerd Font", monospace;
+    border-radius: 0px;
+    box-shadow: none;
+    text-shadow: none;
+}
+
+window,
+#login_window,
+#panel_window,
+menubar {
+    background-color: #2C2C29;
+    color: #F8FAE5;
+    border: 1px solid #787A72;
+}
+
+#panel_window {
+    border-top: none;
+    border-left: none;
+    border-right: none;
+}
+
+entry {
+    background-color: #2C2C29;
+    color: #F8FAE5;
+    border: 1px solid #787A72;
+    padding: 6px 10px;
+    caret-color: #F8FAE5;
+}
+
+entry:focus {
+    border-color: #F8FAE5;
+}
+
+button,
+combobox button {
+    background-color: #2C2C29;
+    color: #F8FAE5;
+    border: 1px solid #787A72;
+    padding: 6px 12px;
+}
+
+button:hover,
+combobox button:hover {
+    background-color: #B8BAB0;
+    color: #2C2C29;
+}
+
+#login_button {
+    background-color: #F8FAE5;
+    color: #2C2C29;
+    border: 1px solid #F8FAE5;
+    font-weight: bold;
+}
+
+#login_button:hover {
+    background-color: #B8BAB0;
+    border-color: #B8BAB0;
+}
+
+menu,
+.menu,
+popover {
+    background-color: #2C2C29;
+    color: #F8FAE5;
+    border: 1px solid #787A72;
+    padding: 4px;
+}
+
+menuitem {
+    color: #F8FAE5;
+    padding: 5px 10px;
+}
+
+menuitem:hover {
+    background-color: #B8BAB0;
+    color: #2C2C29;
+}
+
+infobar.error,
+.error {
+    background-color: #8C8A70;
+    color: #F8FAE5;
+}

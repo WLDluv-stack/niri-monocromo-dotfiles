@@ -1,0 +1,22 @@
+color=2C2C29
+font=JetBrainsMono Nerd Font
+font-size=14
+indicator-radius=90
+indicator-thickness=6
+inside-color=2C2C29
+inside-clear-color=2C2C29
+inside-ver-color=2C2C29
+inside-wrong-color=8C8A70
+ring-color=787A72
+ring-clear-color=B8BAB0
+ring-ver-color=F8FAE5
+ring-wrong-color=8C8A70
+key-hl-color=F8FAE5
+bs-hl-color=8C8A70
+separator-color=2C2C29
+line-color=2C2C29
+text-color=F8FAE5
+text-clear-color=F8FAE5
+text-ver-color=F8FAE5
+text-wrong-color=F8FAE5
+show-failed-attempts

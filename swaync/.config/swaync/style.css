@@ -1,0 +1,56 @@
+* {
+    font-family: "JetBrainsMono Nerd Font", monospace;
+    font-size: 12px;
+    border-radius: 0px;
+}
+
+.notification-row {
+    outline: none;
+}
+
+.notification {
+    background-color: #2C2C29;
+    color: #F8FAE5;
+    border: 1px solid #787A72;
+    padding: 8px;
+    margin: 6px;
+}
+
+.notification-content .summary {
+    color: #F8FAE5;
+    font-weight: bold;
+}
+
+.notification-content .body {
+    color: #B8BAB0;
+}
+
+.close-button {
+    background-color: #2C2C29;
+    color: #8C8A70;
+    border: 1px solid #787A72;
+}
+
+.close-button:hover {
+    background-color: #8C8A70;
+    color: #F8FAE5;
+}
+
+.control-center {
+    background-color: #2C2C29;
+    color: #F8FAE5;
+    border: 1px solid #787A72;
+    padding: 10px;
+}
+
+.widget-title > button {
+    background-color: #2C2C29;
+    color: #F8FAE5;
+    border: 1px solid #787A72;
+    padding: 4px 10px;
+}
+
+.widget-title > button:hover {
+    background-color: #B8BAB0;
+    color: #2C2C29;
+}

@@ -1,0 +1,32 @@
+menu,
+.menu,
+.context-menu,
+popover,
+popover.background {
+    background-color: #2C2C29;
+    color: #F8FAE5;
+    border: 1px solid #787A72;
+    border-radius: 0px;
+}
+
+menuitem,
+modelbutton {
+    color: #F8FAE5;
+    background-color: transparent;
+}
+
+menuitem:hover,
+modelbutton:hover {
+    background-color: #B8BAB0;
+    color: #2C2C29;
+}
+
+menuitem:disabled label,
+modelbutton:disabled label {
+    color: #787A72;
+}
+
+separator {
+    background-color: #787A72;
+    min-height: 1px;
+}

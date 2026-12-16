@@ -1,0 +1,162 @@
+{
+    "layer": "top",
+    "position": "top",
+    "reload_style_on_change": true,
+    "height": 32,
+    "margin-top": 6,
+    "margin-left": 8,
+    "margin-right": 8,
+    "spacing": 3,
+
+    "modules-left": [
+        "custom/launcher",
+        "niri/workspaces",
+        "niri/window",
+        "custom/cava"
+    ],
+    "modules-center": [
+        "clock",
+        "custom/weather"
+    ],
+    "modules-right": [
+        "tray",
+        "custom/clipboard",
+        "custom/screenshot",
+        "custom/notification",
+        "backlight",
+        "custom/nightlight",
+        "pulseaudio",
+        "bluetooth",
+        "network",
+        "battery",
+        "custom/power"
+    ],
+
+    "custom/launcher": {
+        "format": "",
+        "on-click": "fuzzel",
+        "tooltip": false
+    },
+
+    "niri/workspaces": {
+        "format": "{index}",
+        "on-click": "activate"
+    },
+
+    "niri/window": {
+        "format": "{title}",
+        "max-length": 28,
+        "rewrite": {
+            "(.*) - Mozilla Firefox": "Firefox",
+            "(.*)kitty": "kitty"
+        }
+    },
+
+    "custom/cava": {
+        "exec": "~/.config/waybar/cava.sh",
+        "format": "{}",
+        "tooltip": false
+    },
+
+    "clock": {
+        "timezone": "America/Mexico_City",
+        "format": " {:%I:%M %p   %d/%m/%Y}",
+        "tooltip-format": "<tt><small>{calendar}</small></tt>"
+    },
+
+    "custom/weather": {
+        "exec": "curl -sf 'https://wttr.in/?format=%c%t' | tr -d '+' | sed 's/  */ /g'",
+        "interval": 1800,
+        "format": "{}",
+        "tooltip": false
+    },
+
+    "tray": {
+        "icon-size": 14,
+        "spacing": 6
+    },
+
+    "custom/clipboard": {
+        "format": "",
+        "on-click": "bash -c 'SEL=$(cliphist list | fuzzel --dmenu -p \"Portapapeles: \"); [ -n \"$SEL\" ] && printf \"%s\" \"$SEL\" | cliphist decode | wl-copy'",
+        "on-click-right": "cliphist wipe",
+        "tooltip-format": "Clic izq: Historial | Clic der: Limpiar"
+    },
+
+    "custom/screenshot": {
+        "format": "",
+        "on-click": "niri msg action screenshot",
+        "on-click-right": "bash -c 'case $(printf \"Área\\nPantalla completa\\nVentana actual\" | fuzzel --dmenu -l 3 -p \"Captura: \") in \"Área\") sleep 0.3 && niri msg action screenshot ;; \"Pantalla completa\") sleep 0.3 && niri msg action screenshot-screen ;; \"Ventana actual\") sleep 0.3 && niri msg action screenshot-window ;; esac'",
+        "tooltip-format": "Clic izq: Captura de área | Clic der: Opciones"
+    },
+
+    "custom/notification": {
+        "format": "",
+        "on-click": "swaync-client -t -sw",
+        "on-click-right": "swaync-client -d -sw",
+        "tooltip": false
+    },
+
+    "backlight": {
+        "format": " {percent}%",
+        "on-scroll-up": "brightnessctl set +5%",
+        "on-scroll-down": "brightnessctl set 5%-"
+    },
+
+    "custom/nightlight": {
+        "exec": "~/.config/waybar/nightlight.sh",
+        "return-type": "json",
+        "interval": 10,
+        "signal": 8,
+        "on-click": "~/.config/waybar/nightlight.sh toggle",
+        "on-click-right": "~/.config/waybar/nightlight.sh force"
+    },
+
+    "pulseaudio": {
+        "format": " {volume}%",
+        "format-bluetooth": " {volume}%",
+        "format-muted": " Mute",
+        "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+        "on-click-right": "pavucontrol",
+        "on-scroll-up": "wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%+",
+        "on-scroll-down": "wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-"
+    },
+
+    "bluetooth": {
+        "format": " ON",
+        "format-disabled": "󰂲 OFF",
+        "format-off": "󰂲 OFF",
+        "format-connected": " {device_alias}",
+        "format-connected-battery": " {device_alias} {device_battery_percentage}%",
+        "on-click": "bash -c 'bluetoothctl show | grep -q \"Powered: yes\" && bluetoothctl power off || bluetoothctl power on'",
+        "on-click-right": "blueman-manager"
+    },
+
+    "network": {
+        "interval": 5,
+        "format-wifi": " {essid}",
+        "format-ethernet": "󰈀 Ethernet",
+        "format-disconnected": "󰖪 OFF",
+        "on-click": "kitty -e nmtui",
+        "on-click-right": "nm-connection-editor"
+    },
+
+    "battery": {
+        "bat": "BAT0",
+        "adapter": "AC",
+        "interval": 3,
+        "states": {
+            "warning": 30,
+            "critical": 15
+        },
+        "format": " {capacity}%",
+        "format-charging": " {capacity}%",
+        "format-plugged": " {capacity}%"
+    },
+
+    "custom/power": {
+        "format": "",
+        "on-click": "bash -c 'case $(printf \"Cerrar sesión\\nSuspender\\nApagar\" | fuzzel --dmenu -l 3 -p \"Energía: \") in \"Cerrar sesión\") niri msg action quit ;; \"Suspender\") systemctl suspend ;; \"Apagar\") systemctl poweroff ;; esac'",
+        "tooltip": false
+    }
+}

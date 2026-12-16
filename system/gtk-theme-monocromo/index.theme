@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=X-GNOME-Metatheme
+Name=Monocromo
+Encoding=UTF-8
+
+[X-GNOME-Metatheme]
+GtkTheme=Monocromo
+CursorTheme=capitaine-cursors

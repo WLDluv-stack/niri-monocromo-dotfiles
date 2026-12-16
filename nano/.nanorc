@@ -1,0 +1,17 @@
+set linenumbers
+set autoindent
+set tabsize 4
+set tabstospaces
+set mouse
+set indicator
+
+set titlecolor bold,#2C2C29,#F8FAE5
+set statuscolor #2C2C29,#B8BAB0
+set errorcolor bold,#F8FAE5,#8C8A70
+set selectedcolor #2C2C29,#F8FAE5
+set scrollercolor #787A72,#2C2C29
+set numbercolor #787A72,#2C2C29
+set keycolor bold,#F8FAE5,#2C2C29
+set functioncolor #B8BAB0,#2C2C29
+set promptcolor bold,#F8FAE5,#2C2C29
+unbind all

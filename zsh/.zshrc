@@ -39,3 +39,4 @@ bindkey '^[[B' history-substring-search-down
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
 
 export PATH="$HOME/.opencode/bin:$PATH"
+[[ ! -f ~/.p10k-monocromo.zsh ]] || source ~/.p10k-monocromo.zsh
