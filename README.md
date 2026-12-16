@@ -2,7 +2,9 @@
 
 Escritorio monocromo con [Niri](https://github.com/YaLTeR/niri) para Arch Linux y derivados. Una sola paleta en todo: fondo `#2C2C29`, texto `#F8FAE5`, grises `#B8BAB0` y `#787A72`, acento oliva-gris `#8C8A70` y bordes rectos.
 
-<!-- Captura: pendiente, se añade aquí cuando esté lista. -->
+![Escritorio niri monocromo con fastfetch y yazi](assets/screenshot.png)
+
+![Demo del escritorio con cava animado](assets/demo.gif)
 
 ## Qué incluye
 
