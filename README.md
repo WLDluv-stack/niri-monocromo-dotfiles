@@ -24,7 +24,9 @@ Escritorio monocromo con [Niri](https://github.com/YaLTeR/niri) para Arch Linux 
 | `nano` | Editor | `~/.nanorc` |
 | `zsh` | Shell con Oh My Zsh y Powerlevel10k monocromo | `~/.zshrc`, `~/.p10k.zsh`, `~/.oh-my-zsh/custom/` |
 | `fonts` | Fuentes 0xProto Nerd Font | `~/.local/share/fonts/` |
-| `base` | Bash, Neovim/LazyVim, konsolerc, opencode | `~/` y `~/.config/` |
+| `bash` | Shell Bash (`.bashrc`, `.profile`, `.bash_logout`) | `~/` |
+| `nvim` | Neovim con LazyVim | `~/.config/nvim/` |
+| `base` | konsolerc y opencode | `~/.config/` |
 | `system` | Tema GTK del sistema y greeter de LightDM (con sudo, solo si se pide) | `/usr/share/themes/` y `/etc/lightdm/` |
 
 ## Requisitos
